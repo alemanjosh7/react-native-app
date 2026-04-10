@@ -1,10 +1,10 @@
-import { View, Text } from 'react-native'
 import { Link } from 'expo-router'
+import { Text, View } from 'react-native'
 
 const SignIn = () => {
   return (
     <View>
-      <Text>SignIn</Text>
+      <Text>SignInsrr</Text>
       <Link href="/(auth)/sign-up">Create Account</Link>
     </View>
   )

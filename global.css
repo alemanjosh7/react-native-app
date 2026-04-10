@@ -1,11 +1,11 @@
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/preflight.css" layer(base);
 @import "tailwindcss/utilities.css";
- 
+
 @import "nativewind/theme";
 
 @theme {
-    --color-background: white;
+    --color-background: #fff9e3;
     --color-foreground: #081126;
     --color-card: #fff8e7;
     --color-muted: #f6eecf;
@@ -51,13 +51,15 @@
     }
 
     .tabs-pill {
-        @apply size-12 items-center justify-center rounded-full bg-transparent;
+        @apply size-12 items-center justify-center rounded-full;
     }
+}
 
-    .tabs-active {
-        @apply bg-accent;
-    }
+.tabs-active {
+    @apply bg-accent items-center justify-center;
+}
 
+@layer components {
     .tabs-glyph {
         @apply size-6;
     }
